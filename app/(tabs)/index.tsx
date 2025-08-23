@@ -42,5 +42,4 @@ const styles = StyleSheet.create({
     borderRadius: 25,
     fontWeight: '600',
   }
-
 });
